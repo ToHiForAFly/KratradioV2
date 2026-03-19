@@ -1,0 +1,21 @@
+menu "Kratradio-V2 Configuration"
+
+    config I2S_LRCK_PIN
+        int "I2S LRCK (WS) GPIO"
+        default 22
+        help
+            GPIO number for the I2S Word-Select / LRCK signal.
+
+    config I2S_BCK_PIN
+        int "I2S BCK GPIO"
+        default 26
+        help
+            GPIO number for the I2S Bit Clock signal.
+
+    config I2S_DATA_PIN
+        int "I2S DATA GPIO"
+        default 25
+        help
+            GPIO number for the I2S serial data output (DOUT).
+
+endmenu
